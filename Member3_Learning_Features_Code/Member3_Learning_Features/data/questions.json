@@ -1,0 +1,458 @@
+{
+  "Stack": [
+    {
+      "question": "Which principle does a stack follow?",
+      "options": [
+        "FIFO",
+        "LIFO",
+        "Random order",
+        "Priority order"
+      ],
+      "answer": 1,
+      "explanation": "A stack follows Last In, First Out. The last inserted item is removed first."
+    },
+    {
+      "question": "Which operation adds an item to a stack?",
+      "options": [
+        "Pop",
+        "Peek",
+        "Push",
+        "Dequeue"
+      ],
+      "answer": 2,
+      "explanation": "Push inserts a new item at the top of the stack."
+    },
+    {
+      "question": "Which operation reads the top item without removing it?",
+      "options": [
+        "Peek",
+        "Pop",
+        "Push",
+        "Delete"
+      ],
+      "answer": 0,
+      "explanation": "Peek returns the top item and leaves the stack unchanged."
+    },
+    {
+      "question": "What is the time complexity of push in a typical array-based stack?",
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(log n)",
+        "O(n\u00b2)"
+      ],
+      "answer": 0,
+      "explanation": "Adding at the end/top of a dynamic array is typically O(1) amortized."
+    },
+    {
+      "question": "Which is a common use of a stack?",
+      "options": [
+        "Printer scheduling",
+        "Function call management",
+        "Level-order traversal",
+        "Network packet routing"
+      ],
+      "answer": 1,
+      "explanation": "Function calls and their return information are managed using a call stack."
+    }
+  ],
+  "Linear Queue": [
+    {
+      "question": "Which principle does a queue follow?",
+      "options": [
+        "LIFO",
+        "FIFO",
+        "Sorted order",
+        "Random order"
+      ],
+      "answer": 1,
+      "explanation": "A queue follows First In, First Out."
+    },
+    {
+      "question": "Which operation inserts an item into a queue?",
+      "options": [
+        "Dequeue",
+        "Enqueue",
+        "Pop",
+        "Peek"
+      ],
+      "answer": 1,
+      "explanation": "Enqueue adds an item at the rear."
+    },
+    {
+      "question": "From which end is an item normally removed?",
+      "options": [
+        "Rear",
+        "Middle",
+        "Front",
+        "Any end"
+      ],
+      "answer": 2,
+      "explanation": "Dequeue removes the item at the front."
+    },
+    {
+      "question": "What does the Front pointer identify?",
+      "options": [
+        "Newest item",
+        "Next item to be removed",
+        "Last array index",
+        "Queue capacity"
+      ],
+      "answer": 1,
+      "explanation": "Front identifies the first item in the queue."
+    },
+    {
+      "question": "Which is a real-world queue example?",
+      "options": [
+        "Undo history",
+        "Printer jobs",
+        "Recursive calls",
+        "Tree recursion"
+      ],
+      "answer": 1,
+      "explanation": "Print jobs are commonly processed in arrival order."
+    }
+  ],
+  "Circular Queue": [
+    {
+      "question": "What makes a circular queue different from a simple linear array queue?",
+      "options": [
+        "It sorts elements",
+        "It links the last position back to the first",
+        "It uses two stacks",
+        "It has no front"
+      ],
+      "answer": 1,
+      "explanation": "The indices wrap around to reuse freed positions."
+    },
+    {
+      "question": "Which operator is commonly used for circular index movement?",
+      "options": [
+        "+",
+        "-",
+        "%",
+        "//"
+      ],
+      "answer": 2,
+      "explanation": "Modulo keeps the index within the valid array range."
+    },
+    {
+      "question": "A circular queue is full when its count is:",
+      "options": [
+        "0",
+        "1",
+        "Equal to capacity",
+        "Less than capacity"
+      ],
+      "answer": 2,
+      "explanation": "All available slots are occupied when count equals capacity."
+    },
+    {
+      "question": "What is one benefit of a circular queue?",
+      "options": [
+        "It always sorts data",
+        "It reuses freed array positions",
+        "It removes the need for a front",
+        "It only stores strings"
+      ],
+      "answer": 1,
+      "explanation": "Wrap-around allows previously freed slots to be reused."
+    },
+    {
+      "question": "Which application may use a circular queue?",
+      "options": [
+        "Round-robin scheduling",
+        "Undo operation",
+        "Binary search",
+        "Expression parsing only"
+      ],
+      "answer": 0,
+      "explanation": "Round-robin scheduling cycles through tasks."
+    }
+  ],
+  "Linked List": [
+    {
+      "question": "What does a node in a singly linked list usually contain?",
+      "options": [
+        "Only an index",
+        "Data and a next reference",
+        "Two arrays",
+        "A sorting algorithm"
+      ],
+      "answer": 1,
+      "explanation": "A node stores data and a reference to the next node."
+    },
+    {
+      "question": "What does the head represent?",
+      "options": [
+        "Last node",
+        "First node",
+        "Middle node",
+        "Number of nodes"
+      ],
+      "answer": 1,
+      "explanation": "Head points to the first node."
+    },
+    {
+      "question": "What is the time complexity of accessing the kth item by position?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n\u00b2)"
+      ],
+      "answer": 2,
+      "explanation": "A singly linked list must be traversed from the head."
+    },
+    {
+      "question": "What marks the end of a basic singly linked list?",
+      "options": [
+        "A next reference of None",
+        "The smallest value",
+        "A negative number",
+        "The head"
+      ],
+      "answer": 0,
+      "explanation": "The last node's next reference is None."
+    },
+    {
+      "question": "Which operation can be O(1) when inserting at the beginning?",
+      "options": [
+        "Insert at head",
+        "Search by value",
+        "Access item 10",
+        "Sort all nodes"
+      ],
+      "answer": 0,
+      "explanation": "Only the new node and head reference need updating."
+    }
+  ],
+  "Binary Search Tree": [
+    {
+      "question": "In a Binary Search Tree, values smaller than a node are generally placed in its:",
+      "options": [
+        "Right subtree",
+        "Left subtree",
+        "Parent only",
+        "Same node"
+      ],
+      "answer": 1,
+      "explanation": "The BST ordering rule places smaller values to the left."
+    },
+    {
+      "question": "Which traversal of a BST visits values in ascending order?",
+      "options": [
+        "Preorder",
+        "Postorder",
+        "Inorder",
+        "Level order"
+      ],
+      "answer": 2,
+      "explanation": "Inorder traversal visits left, node, then right."
+    },
+    {
+      "question": "How many children can a binary tree node have at most?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Unlimited"
+      ],
+      "answer": 1,
+      "explanation": "A binary tree node has at most two children."
+    },
+    {
+      "question": "What is the average search complexity in a reasonably balanced BST?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n\u00b2)",
+        "O(2^n)"
+      ],
+      "answer": 1,
+      "explanation": "A balanced tree reduces the remaining search area at each level."
+    },
+    {
+      "question": "What can happen to search time in a highly skewed BST?",
+      "options": [
+        "It becomes O(n)",
+        "It is always O(1)",
+        "It becomes O(log log n)",
+        "It cannot search"
+      ],
+      "answer": 0,
+      "explanation": "A skewed BST can behave like a linked list."
+    }
+  ],
+  "Linear Search": [
+    {
+      "question": "How does linear search examine a list?",
+      "options": [
+        "Checks items one by one",
+        "Checks only the middle",
+        "Sorts before every check",
+        "Uses a tree"
+      ],
+      "answer": 0,
+      "explanation": "It checks each item sequentially until a match is found or the list ends."
+    },
+    {
+      "question": "What is the worst-case time complexity of linear search?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n\u00b2)"
+      ],
+      "answer": 2,
+      "explanation": "In the worst case, every element is checked."
+    },
+    {
+      "question": "Does linear search require sorted input?",
+      "options": [
+        "Yes, always",
+        "No",
+        "Only for strings",
+        "Only for even-sized lists"
+      ],
+      "answer": 1,
+      "explanation": "Linear search works with sorted or unsorted data."
+    },
+    {
+      "question": "If the target is the first element, how many comparisons are needed?",
+      "options": [
+        "1",
+        "n",
+        "log n",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "The first comparison finds the target."
+    },
+    {
+      "question": "What is commonly returned when a target is absent in a simple index-based implementation?",
+      "options": [
+        "0",
+        "-1",
+        "None always",
+        "The list length plus one"
+      ],
+      "answer": 1,
+      "explanation": "-1 is a common sentinel meaning not found."
+    }
+  ],
+  "Binary Search": [
+    {
+      "question": "What is a requirement for standard binary search?",
+      "options": [
+        "Input must be sorted",
+        "Input must contain unique values only",
+        "Input must be a linked list",
+        "Input must be reversed"
+      ],
+      "answer": 0,
+      "explanation": "Binary search relies on sorted order to discard half the search range."
+    },
+    {
+      "question": "Which position is checked in each step?",
+      "options": [
+        "First",
+        "Last",
+        "Middle",
+        "Random"
+      ],
+      "answer": 2,
+      "explanation": "It checks the middle element of the current range."
+    },
+    {
+      "question": "What is the time complexity of binary search?",
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(n\u00b2)",
+        "O(1) always"
+      ],
+      "answer": 1,
+      "explanation": "The search interval is approximately halved each step."
+    },
+    {
+      "question": "If the middle value is smaller than the target in ascending data, search:",
+      "options": [
+        "Left half",
+        "Right half",
+        "Both halves",
+        "Restart unsorted"
+      ],
+      "answer": 1,
+      "explanation": "Larger values are to the right in ascending order."
+    },
+    {
+      "question": "What is the middle index commonly calculated as?",
+      "options": [
+        "(low + high) // 2",
+        "low * high",
+        "high - low",
+        "low // high"
+      ],
+      "answer": 0,
+      "explanation": "Integer division gives the middle index."
+    }
+  ],
+  "Bubble Sort": [
+    {
+      "question": "What does Bubble Sort compare?",
+      "options": [
+        "Adjacent elements",
+        "Only first and last",
+        "Random pairs",
+        "Tree levels"
+      ],
+      "answer": 0,
+      "explanation": "Bubble Sort repeatedly compares adjacent elements."
+    },
+    {
+      "question": "When are adjacent values swapped in ascending Bubble Sort?",
+      "options": [
+        "When left is greater than right",
+        "When left is smaller",
+        "Never",
+        "When both are equal"
+      ],
+      "answer": 0,
+      "explanation": "Swapping out-of-order adjacent values moves larger values toward the end."
+    },
+    {
+      "question": "What is the usual worst-case time complexity?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n\u00b2)"
+      ],
+      "answer": 3,
+      "explanation": "Nested passes and comparisons give quadratic worst-case time."
+    },
+    {
+      "question": "What does an optimized Bubble Sort use to detect an already sorted pass?",
+      "options": [
+        "A swapped flag",
+        "A tree",
+        "A queue",
+        "A recursion counter"
+      ],
+      "answer": 0,
+      "explanation": "If no swap occurs during a full pass, the list is sorted."
+    },
+    {
+      "question": "After a complete pass of standard ascending Bubble Sort, which value is in its final position?",
+      "options": [
+        "Smallest remaining",
+        "Largest remaining",
+        "Middle value",
+        "First value"
+      ],
+      "answer": 1,
+      "explanation": "The largest unsorted value moves to the end of the unsorted section."
+    }
+  ]
+}

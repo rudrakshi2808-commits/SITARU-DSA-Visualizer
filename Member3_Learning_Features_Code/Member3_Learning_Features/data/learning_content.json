@@ -1,0 +1,228 @@
+{
+  "Stack": {
+    "definition": "A Stack is a linear data structure that follows LIFO (Last In, First Out). The most recently added item is removed first.",
+    "working": [
+      "Create an empty stack.",
+      "Push adds an item at the top.",
+      "Peek reads the top item without removing it.",
+      "Pop removes and returns the top item."
+    ],
+    "advantages": [
+      "Push and pop are usually O(1).",
+      "Useful for reversing and tracking nested operations."
+    ],
+    "disadvantages": [
+      "Only the top item is directly accessible.",
+      "A fixed-capacity stack can become full."
+    ],
+    "complexity": {
+      "Push": "O(1)",
+      "Pop": "O(1)",
+      "Peek": "O(1)",
+      "Search": "O(n)"
+    },
+    "applications": [
+      "Undo/redo features",
+      "Function call management",
+      "Expression evaluation",
+      "Browser navigation history"
+    ],
+    "example": "A browser's Back action can use a history stack."
+  },
+  "Linear Queue": {
+    "definition": "A Queue is a linear data structure that follows FIFO (First In, First Out).",
+    "working": [
+      "Enqueue inserts at the rear.",
+      "Dequeue removes from the front.",
+      "Front identifies the next item to be removed.",
+      "Rear identifies the newest item."
+    ],
+    "advantages": [
+      "Maintains arrival order.",
+      "Useful for scheduling tasks."
+    ],
+    "disadvantages": [
+      "A simple fixed array queue can waste freed positions unless managed carefully.",
+      "Searching is linear."
+    ],
+    "complexity": {
+      "Enqueue": "O(1) with a rear pointer",
+      "Dequeue": "O(1) with a front pointer",
+      "Search": "O(n)"
+    },
+    "applications": [
+      "Printer job scheduling",
+      "Waiting-line systems",
+      "Task processing"
+    ],
+    "example": "A printer can process documents in the order they arrive."
+  },
+  "Circular Queue": {
+    "definition": "A Circular Queue is a queue in which the last array position connects logically to the first position, allowing freed slots to be reused.",
+    "working": [
+      "Enqueue at the rear position.",
+      "Move indices using modulo capacity.",
+      "Dequeue from the front.",
+      "Track count or front/rear states to detect full and empty conditions."
+    ],
+    "advantages": [
+      "Reuses empty positions.",
+      "Useful for fixed-size buffers."
+    ],
+    "disadvantages": [
+      "Index logic is more complex than a simple queue.",
+      "Capacity is fixed in a basic array implementation."
+    ],
+    "complexity": {
+      "Enqueue": "O(1)",
+      "Dequeue": "O(1)",
+      "Front": "O(1)"
+    },
+    "applications": [
+      "Round-robin scheduling",
+      "Circular buffers",
+      "Streaming data buffers"
+    ],
+    "example": "A fixed-size buffer can reuse slots as older data is consumed."
+  },
+  "Linked List": {
+    "definition": "A Linked List is a collection of nodes. Each node stores data and a reference to the next node.",
+    "working": [
+      "Head points to the first node.",
+      "Each node points to the next node.",
+      "The last node points to None.",
+      "Insertion and deletion update links."
+    ],
+    "advantages": [
+      "Can grow and shrink dynamically.",
+      "Insertion at the beginning is O(1)."
+    ],
+    "disadvantages": [
+      "Access by index requires traversal.",
+      "Each node stores an extra reference."
+    ],
+    "complexity": {
+      "Insert at beginning": "O(1)",
+      "Search": "O(n)",
+      "Access by position": "O(n)",
+      "Insert at end": "O(n) without tail pointer"
+    },
+    "applications": [
+      "Playlists",
+      "Implementing stacks and queues",
+      "Navigation between connected items"
+    ],
+    "example": "A playlist can connect one song node to the next song node."
+  },
+  "Binary Search Tree": {
+    "definition": "A Binary Search Tree is a binary tree where values smaller than a node are placed in its left subtree and larger values in its right subtree. This implementation ignores duplicate values.",
+    "working": [
+      "Start with a root node.",
+      "Compare a new value with the current node.",
+      "Move left for smaller values and right for larger values.",
+      "Repeat until an empty child position is found."
+    ],
+    "advantages": [
+      "Efficient search, insertion and deletion when reasonably balanced.",
+      "Inorder traversal produces sorted values."
+    ],
+    "disadvantages": [
+      "A skewed tree can take O(n) time.",
+      "Balancing is not automatic in a basic BST."
+    ],
+    "complexity": {
+      "Search": "O(log n) average, O(n) worst",
+      "Insert": "O(log n) average, O(n) worst",
+      "Delete": "O(log n) average, O(n) worst"
+    },
+    "applications": [
+      "Ordered data lookup",
+      "Symbol tables (with suitable tree variants)",
+      "Maintaining sorted data"
+    ],
+    "example": "A BST can organize numeric values so smaller and larger values are reached by comparisons."
+  },
+  "Linear Search": {
+    "definition": "Linear Search checks elements one by one until the target is found or the list ends.",
+    "working": [
+      "Start at index 0.",
+      "Compare the current item with the target.",
+      "If equal, return its index.",
+      "Otherwise move to the next item; if the list ends, report not found."
+    ],
+    "advantages": [
+      "Very simple.",
+      "Works on unsorted data."
+    ],
+    "disadvantages": [
+      "Can require checking every element."
+    ],
+    "complexity": {
+      "Best": "O(1)",
+      "Average": "O(n)",
+      "Worst": "O(n)"
+    },
+    "applications": [
+      "Small lists",
+      "Unsorted collections",
+      "Finding a value in simple records"
+    ],
+    "example": "Checking each name in an unsorted attendance list."
+  },
+  "Binary Search": {
+    "definition": "Binary Search finds a target in sorted data by repeatedly checking the middle element and discarding half of the remaining range.",
+    "working": [
+      "Ensure values are sorted in ascending order.",
+      "Set low and high boundaries.",
+      "Calculate the middle index.",
+      "If the middle value is too small, search right; if too large, search left.",
+      "Stop when found or low becomes greater than high."
+    ],
+    "advantages": [
+      "Fast for large sorted arrays.",
+      "Uses O(log n) comparisons."
+    ],
+    "disadvantages": [
+      "Requires sorted data.",
+      "Array-based binary search needs efficient middle access."
+    ],
+    "complexity": {
+      "Best": "O(1)",
+      "Average": "O(log n)",
+      "Worst": "O(log n)"
+    },
+    "applications": [
+      "Searching sorted lists",
+      "Dictionary and index lookup concepts"
+    ],
+    "example": "Finding a word in an alphabetically sorted list by repeatedly checking the middle."
+  },
+  "Bubble Sort": {
+    "definition": "Bubble Sort repeatedly compares adjacent elements and swaps them when they are in the wrong order.",
+    "working": [
+      "Start at the beginning of the list.",
+      "Compare each adjacent pair.",
+      "Swap if the left value is greater than the right value.",
+      "Repeat passes until sorted; stop early if a pass makes no swaps."
+    ],
+    "advantages": [
+      "Easy to understand and implement.",
+      "Can stop early for already sorted input."
+    ],
+    "disadvantages": [
+      "Inefficient for large lists.",
+      "Worst-case time is O(n\u00b2)."
+    ],
+    "complexity": {
+      "Best": "O(n) with early-stop optimization",
+      "Average": "O(n\u00b2)",
+      "Worst": "O(n\u00b2)",
+      "Space": "O(1) for in-place version"
+    },
+    "applications": [
+      "Teaching sorting fundamentals",
+      "Very small datasets"
+    ],
+    "example": "Sorting a few marks by repeatedly swapping adjacent marks that are out of order."
+  }
+}

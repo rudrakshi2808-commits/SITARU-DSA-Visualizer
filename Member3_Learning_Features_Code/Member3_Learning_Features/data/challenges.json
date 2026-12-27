@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Stack",
+    "title": "Reverse a word",
+    "difficulty": "Easy",
+    "task": "Use a stack to reverse the string 'DATA'. Expected result: 'ATAD'.",
+    "hint": "Push each character, then pop all characters."
+  },
+  {
+    "topic": "Linear Queue",
+    "title": "Queue the print jobs",
+    "difficulty": "Easy",
+    "task": "Enqueue 3, 6 and 9, then dequeue once. What remains?",
+    "hint": "A queue removes the earliest inserted value first."
+  },
+  {
+    "topic": "Circular Queue",
+    "title": "Reuse a circular slot",
+    "difficulty": "Medium",
+    "task": "A circular queue has capacity 3. Enqueue 1, 2, 3; dequeue once; enqueue 4. What is the logical queue?",
+    "hint": "The rear index wraps around using modulo capacity."
+  },
+  {
+    "topic": "Linked List",
+    "title": "Build a short list",
+    "difficulty": "Easy",
+    "task": "Create a linked list containing 5, 10 and 15 in that order.",
+    "hint": "Create nodes and connect each node's next reference."
+  },
+  {
+    "topic": "Binary Search Tree",
+    "title": "Insert BST values",
+    "difficulty": "Medium",
+    "task": "Insert 8, 4, 12, 2 and 6. Write the inorder traversal.",
+    "hint": "Inorder visits left subtree, node, then right subtree."
+  },
+  {
+    "topic": "Linear Search",
+    "title": "Find a value",
+    "difficulty": "Easy",
+    "task": "Find 7 in [2, 7, 4, 9]. Give its zero-based index.",
+    "hint": "Check the values from left to right."
+  },
+  {
+    "topic": "Binary Search",
+    "title": "Search the sorted list",
+    "difficulty": "Medium",
+    "task": "Search for 12 in [2, 5, 8, 12, 16, 20]. Record the middle indices checked.",
+    "hint": "Use low, high and mid = (low + high) // 2."
+  },
+  {
+    "topic": "Bubble Sort",
+    "title": "One bubble pass",
+    "difficulty": "Medium",
+    "task": "Perform the first full ascending Bubble Sort pass on [5, 1, 4, 2].",
+    "hint": "Compare adjacent pairs from left to right."
+  }
+]
