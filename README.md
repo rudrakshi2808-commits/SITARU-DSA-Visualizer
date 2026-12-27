@@ -89,9 +89,9 @@ SITARU-DSA-Visualizer/
 
 This is a collaborative three-member project. Each member should update this section with their **real name, GitHub profile, and actual contributions** before the final public release.
 
-- **Module 1 – DSA Core Engine:** [Member 1 name] – [GitHub profile]
-- **Module 2 – GUI & Visualization:** [Member 2 name] – [GitHub profile]
-- **Module 3 – Learning Features:** [Member 3 name] – [GitHub profile]
+- **Module 1 – DSA Core Engine:** Rudrakshi Chaudhary
+- **Module 2 – GUI & Visualization:** Siddhi Sharma 
+- **Module 3 – Learning Features:** Tanvi Choudhary 
 
 ## Contributing
 
